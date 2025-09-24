@@ -17,9 +17,4 @@ Breve descripción de tu TFM:
 
 ## 🛠️ Uso
 
-Si alguien quiere replicar tu laboratorio o revisar scripts:  
-1. Descargar los archivos del repositorio.  
-2. Seguir las instrucciones de cada script en `/Scripts`.  
-3. Abrir los diagramas en `/Diagrams` para entender la arquitectura del laboratorio.
-
-
+En proceso...
