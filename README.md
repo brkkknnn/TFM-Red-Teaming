@@ -5,7 +5,7 @@ Repositorio del Trabajo Fin de Máster (TFM) en Ciberseguridad: Red Teaming.
 ## 📄 Contenido del repositorio
 
 - `DiezGomezPablo_TFM.pdf` - PDF final del TFM.
-- `Propuesta_TFM_Red_Teaming.pdf` - Propuesta inicial del TFM (opcional).
+- `Propuesta_TFM_Red_Teaming.pdf` - Propuesta inicial del TFM
 - `/LateX` - Código fuente en LaTeX utilizado para generar el documento.
 - `/Diagrams` - Diagramas y figuras utilizadas en el TFM.
 - `/Scripts` - Scripts y herramientas creadas o utilizadas durante el TFM.
