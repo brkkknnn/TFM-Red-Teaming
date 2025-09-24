@@ -1,0 +1,70 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{\numberline {1}Introducción}{2}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Motivación}{2}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Objetivos}{3}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Objetivo General}{3}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Objetivos Específicos}{3}{subsection.1.2.2}%
+\contentsline {section}{\numberline {1.3}Metodología}{4}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Diseño y Preparación del Entorno}{4}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Configuración del Red Team}{4}{subsection.1.3.2}%
+\contentsline {subsection}{\numberline {1.3.3}Ejecución del Ataque}{4}{subsection.1.3.3}%
+\contentsline {subsection}{\numberline {1.3.4}Monitoreo y Análisis Forense}{4}{subsection.1.3.4}%
+\contentsline {subsection}{\numberline {1.3.5}Documentación y Evaluación}{4}{subsection.1.3.5}%
+\contentsline {chapter}{\numberline {2}Diseño de Infraestructura de Laboratorio}{5}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Segmentación de Red}{5}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Equipos por Segmento}{6}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Usuarios y Active Directory (192.168.20.0/24)}{6}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Administración (192.168.10.0/24)}{6}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Red de Seguridad (192.168.30.0/24)}{6}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}Red de Ataque (192.168.100.0/24)}{7}{subsection.2.2.4}%
+\contentsline {section}{\numberline {2.3}Reglas de Firewall}{7}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Justificación del Diseño}{7}{section.2.4}%
+\contentsline {chapter}{\numberline {3}Fases de Ataque (Resumen)}{8}{chapter.3}%
+\contentsline {chapter}{\numberline {4}Reconocimiento y Acceso Inicial}{9}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Fase de Reconocimiento}{9}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Reconocimiento Pasivo}{9}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Reconocimiento Activo}{10}{subsection.4.1.2}%
+\contentsline {section}{\numberline {4.2}Acceso Inicial: Via Phishing}{11}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Recepcion del Payload}{11}{subsection.4.2.1}%
+\contentsline {section}{\numberline {4.3}Post-Explotación Inicial}{13}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Resumen de la Fase}{13}{section.4.4}%
+\contentsline {chapter}{\numberline {5}Escalada de Privilegios y Movimiento Lateral}{14}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Enumeración del Sistema}{14}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Escalada de Privilegios con Mimikatz}{14}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Movimiento Lateral con Pass-the-Hash}{16}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Pivoting y Persistencia}{16}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Resumen de la Fase}{16}{section.5.5}%
+\contentsline {chapter}{\numberline {6}Exfiltracion y Analisis Forense}{17}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Tecnicas de Exfiltracion}{17}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Canal Encubierto: DNS Tunneling}{17}{subsection.6.1.1}%
+\contentsline {section}{\numberline {6.2}Recoleccion de Logs y Evidencias}{17}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Sysmon y Windows Event Logs}{17}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}Zeek y Suricata}{18}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.2.3}Wazuh y Dashboards de SIEM}{19}{subsection.6.2.3}%
+\contentsline {section}{\numberline {6.3}Resumen del Analisis Forense}{19}{section.6.3}%
+\contentsline {chapter}{\numberline {7}Línea de Tiempo del Ataque Simulado}{20}{chapter.7}%
+\contentsline {chapter}{\numberline {8}Análisis de Impacto Simulado}{22}{chapter.8}%
+\contentsline {chapter}{\numberline {9}Evaluación de los Resultados}{23}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Cumplimiento de Objetivos}{23}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Lecciones Aprendidas}{23}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Limitaciones Técnicas Observadas}{24}{section.9.3}%
+\contentsline {chapter}{\numberline {10}Marco Normativo y Buenas Prácticas}{25}{chapter.10}%
+\contentsline {section}{\numberline {10.1}ISO/IEC 27001: Sistemas de Gestión de Seguridad de la Información}{25}{section.10.1}%
+\contentsline {section}{\numberline {10.2}NIST SP 800-115: Technical Guide to Information Security Testing and Assessment}{25}{section.10.2}%
+\contentsline {section}{\numberline {10.3}MITRE ATT\&CK Framework}{26}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Esquema Nacional de Seguridad (ENS)}{26}{section.10.4}%
+\contentsline {chapter}{\numberline {11}Resumen Táctico MITRE ATT\&CK}{27}{chapter.11}%
+\contentsline {chapter}{\numberline {12}Conclusiones y Recomendaciones}{28}{chapter.12}%
+\contentsline {section}{\numberline {12.1}Conclusiones Generales}{28}{section.12.1}%
+\contentsline {section}{\numberline {12.2}Recomendaciones Técnicas}{28}{section.12.2}%
+\contentsline {subsection}{\numberline {12.2.1}Hardening y Supervisión de Sistemas}{28}{subsection.12.2.1}%
+\contentsline {subsection}{\numberline {12.2.2}Mejoras en Monitoreo y Detección}{29}{subsection.12.2.2}%
+\contentsline {subsection}{\numberline {12.2.3}Simulaciones Regulares y Formación}{29}{subsection.12.2.3}%
+\contentsline {section}{\numberline {12.3}Limitaciones y Trabajo Futuro}{29}{section.12.3}%
+\contentsline {section}{\numberline {12.4}Valoración Final}{30}{section.12.4}%
+\contentsline {chapter}{\numberline {13}Herramientas Utilizadas}{32}{chapter.13}%
+\contentsline {section}{\numberline {13.1}Herramientas Ofensivas}{32}{section.13.1}%
+\contentsline {section}{\numberline {13.2}Herramientas Defensivas y Forenses}{32}{section.13.2}%
+\contentsline {section}{\numberline {13.3}Otras Utilidades Complementarias}{33}{section.13.3}%
+\contentsline {chapter}{\numberline {14}Bibliografía}{36}{chapter.14}%
+\contentsline {chapter}{\numberline {15}Anexos}{37}{chapter.15}%
